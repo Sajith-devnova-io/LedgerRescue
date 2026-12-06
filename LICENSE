@@ -1,0 +1,34 @@
+LedgerRescue - Binary Distribution License (DRAFT)
+
+Copyright (c) 2026 Sajith Sabu. All rights reserved.
+
+This repository contains:
+  1. The LedgerRescue desktop application installer (compiled binary).
+  2. The "ledgerrescue-go" Go package source, and the compiled
+     "ledgerrescue_ffi.dll" library it loads.
+
+Permission is granted to any person obtaining these files to use them
+(install and run the desktop application; import and use the Go package
+in your own programs, against your own Tally data) for personal or
+internal business purposes.
+
+The following are NOT permitted without prior written permission from the
+copyright holder:
+  - Redistributing, reselling, or sublicensing the installer or the DLL,
+    as part of another product or service.
+  - Reverse-engineering, decompiling, or disassembling the compiled DLL,
+    except to the extent such a restriction is not permitted by law.
+  - Removing or altering this notice from copies of these files.
+
+The Go package source code (everything under go/) may be used, copied and
+modified for the purpose of calling the accompanying DLL; it may not be
+used to build a replacement for, or to redistribute, the DLL itself.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND. IN NO EVENT
+SHALL THE AUTHOR BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING
+FROM THE USE OF THE SOFTWARE.
+
+---
+NOTE: This is a draft license written for the repository owner to review,
+not legal advice. Consider having it checked (or replaced with a standard
+license such as a proprietary EULA you already use) before relying on it.
